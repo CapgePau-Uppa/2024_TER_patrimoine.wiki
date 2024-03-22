@@ -2,16 +2,20 @@
 
 Ce guide vous explique comment démarrer l'application sur votre environnement local.
 
+<br />
+
 ## Récupération de la Base de donnée
 
 [ Script de récupération des données ]
 
+<br />
 
 ## Si la base est installée sur Mamp
 
 1. Ouvrez l'interface Mamp.
 2. Lancez le serveur de base de données.
 
+<br />
 
 ## Lancement de l'application
 
