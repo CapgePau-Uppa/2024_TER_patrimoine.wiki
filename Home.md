@@ -37,4 +37,6 @@ Exécutez le script de lancement `start.bat` depuis le terminal.
 start.bat
 ```
 
+<br />
+
 Cela démarrera l'application et vous permettra d'accéder à celle-ci via votre navigateur web.
