@@ -1,0 +1,34 @@
+# Guide de démarrage de l'application
+
+Ce guide vous explique comment démarrer l'application sur votre environnement local.
+
+## Récupération de la Base de donnée
+
+[ Script de récupération des données ]
+
+## Si la base est installée sur Mamp
+
+1. Ouvrez l'interface Mamp.
+2. Lancez le serveur de base de données.
+
+## Lancement de l'application
+
+Pour lancer l'application, suivez les étapes ci-dessous :
+
+### Sur Linux / MacOS
+
+Exécutez le script de lancement `start.sh` depuis le terminal.
+
+```bash
+./start.sh
+```
+
+### Sur Windows
+
+Exécutez le script de lancement `start.bat` depuis le terminal.
+
+```bash
+start.bat
+```
+
+Cela démarrera l'application et vous permettra d'accéder à celle-ci via votre navigateur web.
