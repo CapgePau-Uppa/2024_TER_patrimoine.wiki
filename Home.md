@@ -10,9 +10,9 @@ Ce guide vous explique comment démarrer l'application sur votre environnement l
 
 <br />
 
-## Si la base est installée sur Mamp
+## Si la base est installée sur Mamp/Xamp
 
-1. Ouvrez l'interface Mamp.
+1. Ouvrez l'interface Mamp/Xamp.
 2. Lancez le serveur de base de données.
 
 <br />
