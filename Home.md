@@ -4,26 +4,21 @@ Ce guide vous explique comment démarrer l'application sur votre environnement l
 
 <br />
 
-## Récupération de la Base de donnée
+## Lancement du site
 
-[ Script de récupération des données ]
+Pour lancer l'application, exécutez le fichier start comme spécifié ci-dessous.
 
-<br />
+Ce fichier s'occupe de : 
+- Lancer l'application docker desktop (assurez-vous d'avoir l'application installée)
+- Récupérer le database dump pour créer une base de donnée mySQL sur le container
+- Lancer le backend de l'application
+- Lancer le frontend de l'application
+- Donne le lien localhost à ouvrir sur un navigateur pour accéder au site
 
-## Si la base est installée sur Mamp/Xamp
-
-1. Ouvrez l'interface Mamp/Xamp.
-2. Lancez le serveur de base de données.
-
-<br />
-
-## Lancement de l'application
-
-Pour lancer l'application, suivez les étapes ci-dessous :
 
 ### Sur Linux / MacOS
 
-Exécutez le script de lancement `start.sh` depuis le terminal.
+Exécutez le script de lancement `start.sh` depuis le terminal à la racine du projet.
 
 ```bash
 ./start.sh
@@ -31,7 +26,7 @@ Exécutez le script de lancement `start.sh` depuis le terminal.
 
 ### Sur Windows
 
-Exécutez le script de lancement `start.bat` depuis le terminal.
+Exécutez le script de lancement `start.bat` depuis le terminal à la racine du projet.
 
 ```bash
 start.bat
@@ -39,4 +34,4 @@ start.bat
 
 <br />
 
-Cela démarrera l'application et vous permettra d'accéder à celle-ci via votre navigateur web.
+Cela lancera l'application et vous permettra d'accéder à celle-ci via votre navigateur web en cliquant sur le lien localhost fourni par le terminal.
