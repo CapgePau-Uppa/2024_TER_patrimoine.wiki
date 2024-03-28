@@ -15,6 +15,7 @@ Ce fichier s'occupe de :
 - Lancer le frontend de l'application
 - Donne le lien localhost à ouvrir sur un navigateur pour accéder au site
 
+<br />
 
 ### Sur Linux / MacOS
 
