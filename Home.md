@@ -13,11 +13,11 @@ Ce fichier s'occupe de :
 - Récupérer le database dump pour créer une base de donnée mySQL sur le container,
 - Lancer le script `start.sh`ou `start.bat`selon le système utilisé.
 
-</br>
+<br />
 
 Si vous avez déjà la base, vous pouvez exécuter directement les fichiers `start`, voir ci-dessous.
 
-</br>
+<br />
 
 ## Lancement du site
 
