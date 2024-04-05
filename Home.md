@@ -6,7 +6,7 @@ Ce guide vous explique comment démarrer l'application sur votre environnement l
 
 ## Récupération de la base de donnée
 
-Pour récupérer la base, il suffit de lancer le script `start-docker.sh`(pour Linux/MacOS) ou `start-docker.bat`(pour Windows).
+Pour récupérer la base, il suffit de lancer le script `./start-docker.sh`(pour Linux/MacOS) ou `start-docker.bat`(pour Windows) depuis la racine du projet.
 
 Ce fichier s'occupe de :
 - Lancer l'application docker desktop (assurez-vous d'avoir l'application installée),
@@ -21,7 +21,7 @@ Si vous avez déjà la base, vous pouvez exécuter directement les fichiers `sta
 
 ## Lancement du site
 
-Pour lancer l'application, exécutez le script `start.sh`(pour Linux/MacOS) ou `start.bat`(pour Windows).
+Pour lancer l'application, exécutez le script `./start.sh`(pour Linux/MacOS) ou `start.bat`(pour Windows) depuis al racine du projet.
 
 Ce fichier s'occupe de : 
 - Lancer le backend de l'application,
