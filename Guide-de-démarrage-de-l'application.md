@@ -11,19 +11,14 @@ Pour récupérer la base, il suffit de lancer le script `./start-docker.sh`(pour
 Ce fichier s'occupe de :
 - Lancer l'application docker desktop (assurez-vous d'avoir l'application installée),
 - Récupérer le database dump pour créer une base de donnée mySQL sur le container,
-- Lancer le script `start.sh`ou `start.bat`selon le système utilisé.
-
-<br />
-
-Si vous avez déjà la base, vous pouvez exécuter directement les fichiers `start`, voir ci-dessous.
+- Démarrer le container,
+- Lancer le script `start.sh` ou `start.bat` selon le système utilisé.
 
 <br />
 
 ## Lancement du site
 
-Pour lancer l'application, exécutez le script `./start.sh`(pour Linux/MacOS) ou `start.bat`(pour Windows) depuis al racine du projet.
-
-Ce fichier s'occupe de : 
+Ces fichiers s'occupent de : 
 - Lancer le backend de l'application,
 - Lancer le frontend de l'application,
 - Donner le lien localhost à ouvrir sur un navigateur pour accéder au site.
