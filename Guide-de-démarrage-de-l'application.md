@@ -1,6 +1,9 @@
 # Guide de démarrage de l'application
 
 Ce guide vous explique comment démarrer l'application sur votre environnement local.
+Avant d'installer ce projet, vérifiez bien que vous ayez les prérequis suivants :
+- Java avec une version ≥ 17
+- Node.js avec une version > 18.13
 
 <br />
 
